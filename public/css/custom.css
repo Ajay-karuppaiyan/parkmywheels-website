@@ -6661,3 +6661,21 @@ header.main-header .header-sticky.active {
     object-fit: cover !important;
     border-radius: 500px !important;
 }
+
+/* Make the How It Work image a vertical capsule/oval shape */
+.how-work-image figure.reveal {
+    display: block !important;
+    width: 350px !important;
+    height: 550px !important;
+    border-radius: 500px !important;
+    overflow: hidden !important;
+    margin-left: auto !important;
+    margin-right: 110px !important; /* Increased to give more space before the green asterisk */
+}
+
+.how-work-image figure.reveal img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 500px !important;
+}

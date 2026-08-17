@@ -31,7 +31,7 @@ export default function RootLayout({
         <link href="/css/animate.css" rel="stylesheet" />
         <link rel="stylesheet" href="/css/magnific-popup.css" />
         <link rel="stylesheet" href="/css/mousecursor.css" />
-        <link href="/css/custom.css?v=18" rel="stylesheet" />
+        <link href="/css/custom.css?v=20" rel="stylesheet" />
       </head>
       <body>
         <div className="preloader">
